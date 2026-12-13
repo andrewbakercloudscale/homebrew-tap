@@ -2,15 +2,15 @@
 class ColimaDashboard < Formula
   desc "Local web dashboard for Colima: containers, images, logs, Kubernetes and fixes"
   homepage "https://github.com/andrewbakercloudscale/colima-dashboard"
-  version "0.1.27"
+  version "0.1.28"
   license "Apache-2.0"
 
   if Hardware::CPU.arm?
-    url "https://github.com/andrewbakercloudscale/colima-dashboard/releases/download/v0.1.27/colima-dashboard_0.1.27_darwin_arm64.tar.gz"
-    sha256 "efcb4765712318fa004ed6f80b99c75efd7f8588b913eb6e20da8fa8a99bd0a6"
+    url "https://github.com/andrewbakercloudscale/colima-dashboard/releases/download/v0.1.28/colima-dashboard_0.1.28_darwin_arm64.tar.gz"
+    sha256 "8426b398730c75d004960cf4c5d3ce4c1429256e982b8badad589c55b303a120"
   else
-    url "https://github.com/andrewbakercloudscale/colima-dashboard/releases/download/v0.1.27/colima-dashboard_0.1.27_darwin_amd64.tar.gz"
-    sha256 "47dde3459811b83987a4b43b524ff6d7b501de399008da9b6803331f122a29fb"
+    url "https://github.com/andrewbakercloudscale/colima-dashboard/releases/download/v0.1.28/colima-dashboard_0.1.28_darwin_amd64.tar.gz"
+    sha256 "2058f6b55554b09f0a607454c90b1b410c35b864cf10eddda47f6e903ed7ca4b"
   end
 
   depends_on "colima"
