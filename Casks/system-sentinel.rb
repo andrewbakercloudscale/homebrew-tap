@@ -15,7 +15,7 @@ cask "system-sentinel" do
 
   # The app updates itself; brew upgrade leaves it alone unless --greedy.
   auto_updates true
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "System Sentinel.app"
 
