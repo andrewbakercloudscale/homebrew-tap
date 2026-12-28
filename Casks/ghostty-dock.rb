@@ -9,7 +9,7 @@ cask "ghostty-dock" do
 
   # The app updates itself; brew upgrade leaves it alone unless --greedy.
   auto_updates true
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Ghostty Dock/Ghostty Dock.app"
 
