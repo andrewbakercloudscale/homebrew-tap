@@ -1,4 +1,17 @@
-# Homebrew tap for Colima Dashboard
+# Homebrew tap
+
+## Ghostty Dock
+
+```sh
+brew install --cask andrewbakercloudscale/tap/ghostty-dock
+```
+
+Then open Ghostty Dock from Applications; it installs its hooks on first launch.
+The cask is written by `scripts/update-tap.sh` in
+[ghossty-dock](https://github.com/andrewbakercloudscale/ghossty-dock) on each release.
+The app updates itself, so `brew upgrade` skips it unless `--greedy`.
+
+## Colima Dashboard
 
 ```sh
 brew install andrewbakercloudscale/tap/colima-dashboard
