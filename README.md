@@ -1,5 +1,17 @@
 # Homebrew tap
 
+## System Sentinel
+
+```sh
+brew trust --cask andrewbakercloudscale/tap/system-sentinel   # Homebrew asks this for any non-official tap
+brew install --cask andrewbakercloudscale/tap/system-sentinel
+```
+
+A menu bar doctor for your Mac: why it is slow, hot, short of memory or draining. The cask is
+written by `scripts/update-tap.sh` in
+[system-sentinel](https://github.com/andrewbakercloudscale/system-sentinel) on each release.
+The app updates itself, so `brew upgrade` skips it unless `--greedy`.
+
 ## Ghostty Dock
 
 ```sh
