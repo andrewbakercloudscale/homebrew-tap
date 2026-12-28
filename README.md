@@ -3,6 +3,7 @@
 ## Ghostty Dock
 
 ```sh
+brew trust --cask andrewbakercloudscale/tap/ghostty-dock   # Homebrew asks this for any non-official tap
 brew install --cask andrewbakercloudscale/tap/ghostty-dock
 ```
 
