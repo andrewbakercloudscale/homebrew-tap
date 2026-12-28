@@ -15,9 +15,10 @@ The app updates itself, so `brew upgrade` skips it unless `--greedy`.
 ## Ghostty Dock
 
 ```sh
-brew trust --cask andrewbakercloudscale/tap/ghostty-dock   # Homebrew asks this for any non-official tap
-brew install --cask andrewbakercloudscale/tap/ghostty-dock
+brew trust --cask andrewbakercloudscale/tap/ghostty-dock && brew install --cask andrewbakercloudscale/tap/ghostty-dock
 ```
+
+`brew trust` is needed because Homebrew asks it for any tap outside its official list.
 
 Then open Ghostty Dock from Applications; it installs its hooks on first launch.
 The cask is written by `scripts/update-tap.sh` in
